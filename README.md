@@ -8,6 +8,12 @@ The project models a human-led verification workflow: break an answer into factu
 
 **Scope note:** The included records are fictional examples for demonstrating the workflow. They are not completed investigations, real source checks or official benchmark tasks. The toolkit does not browse the web or certify that a URL is credible; the reviewer must inspect each source.
 
+## Case study and sample results
+
+![Synthetic demonstration results for the claim audit CSV](docs/images/evidence-audit-results.svg)
+
+Read the [full case study](docs/case-study.md) for the claim-verification methodology, verdict definitions, evidence-gap analysis, implementation details and limitations.
+
 ## What it does
 
 - Stores question, model claim, expected answer and source metadata in a CSV.
@@ -22,9 +28,12 @@ The project models a human-led verification workflow: break an answer into factu
 .
 ├── data/
 │   └── sample_claim_audit.csv
+├── docs/
+│   ├── case-study.md
+│   └── images/
+│       └── evidence-audit-results.svg
 ├── templates/
 │   └── claim_audit_template.csv
-├── reports/
 ├── src/
 │   └── answer_audit/
 │       ├── __init__.py
@@ -32,8 +41,7 @@ The project models a human-led verification workflow: break an answer into factu
 │       └── cli.py
 ├── tests/
 │   └── test_audit.py
-├── pyproject.toml
-└── README.md
+└── pyproject.toml
 ```
 
 ## Requirements and setup
@@ -99,4 +107,4 @@ python -m unittest discover -s tests -v
 
 ## Portfolio transparency
 
-This repository is an independent portfolio demonstration. Review and understand the implementation before discussing it in an interview; the sample records are synthetic and the repository does not claim official benchmark ownership or affiliation.
+This repository is an independent portfolio demonstration. Its fictional sample records and placeholder sources must not be presented as completed real-world research.
