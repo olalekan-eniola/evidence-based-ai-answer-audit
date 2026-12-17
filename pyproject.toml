@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-based-ai-answer-audit"
+version = "1.0.0"
+description = "A CSV-based workflow for human review of AI factual claims and evidence."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Olalekan Eniola"}]
+
+[project.scripts]
+answer-audit = "answer_audit.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
